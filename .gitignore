@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+bimmertools.log
+
+# Backups (may contain sensitive vehicle data)
+*_backup.json
+fsc_backup*.json
+coding_backup*.json
+
+# Data directory (user-specific)
+data/*.json
+data/*.bin
+
+# Distribution
+*.tar.gz
+*.whl
